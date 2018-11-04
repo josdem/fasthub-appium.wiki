@@ -1,0 +1,22 @@
+### US2 Profile
+
+**As a** user, 
+**I want** to be able to see my profile
+**so that** I get an overview regarding my user information in Github
+
+#### Acceptance Criteria
+
+We should detect:
+
+**Mainly components in the window**
+
+- Avatar
+- Name
+- Username
+- Following Information
+- Followers Information
+- Company
+- Location
+- Email
+- Website
+- Joining Date
