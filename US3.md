@@ -1,4 +1,4 @@
-### US2 Profile
+### US3 Organizations
 
 **As a** user, 
 **I want** to be able to see my organizations
