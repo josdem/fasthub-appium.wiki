@@ -13,6 +13,7 @@ We should detect:
 - Avatar
 - Name
 - Username
+- Description
 - Following Information
 - Followers Information
 - Company
