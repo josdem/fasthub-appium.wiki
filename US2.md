@@ -16,7 +16,7 @@ We should detect:
 - Description
 - Following Information
 - Followers Information
-- Company
+- Organization
 - Location
 - Email
 - Website
